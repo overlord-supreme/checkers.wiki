@@ -7,9 +7,11 @@
 ## Challenges
 
 ## Stability
+  -No reliance on port forwarding
 
+  -Cloud hosted service with free account (20 CCU max)
 ## Size
-
+  -Small Asset package with easily understood methods that are overridden for implementation
 ## Misc
 
 ## References
