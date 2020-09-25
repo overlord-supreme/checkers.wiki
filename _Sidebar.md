@@ -11,3 +11,4 @@
   - **[Class Information](class-info)**
   - **[Assignment Information](assignment-info)**
   - **[Readings](readings)**
+  - **[Misc](misc)**
