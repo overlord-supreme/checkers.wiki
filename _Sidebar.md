@@ -13,9 +13,10 @@
   - **[Assignment Information](assignment-info)**
   - **[Readings](readings)**
   - **[Misc](misc)**
-- **Game Networking Experiment**
-  - **[How did Mirror Go?](mirror-results)**
-  - **[How did Photon Go?](photon-results)**
+- **Networking**
+  - **[Review: *Mirror*](mirror-results)**
+  - **[Review: *Photon*](photon-results)**
+  - **[Network Setup](network-setup)**
 - **Wisdom**
   - **[Initial Talks](initial-talks)**
   - **[Agile](agile)**
