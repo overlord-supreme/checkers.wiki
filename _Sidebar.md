@@ -13,6 +13,9 @@
   - **[Assignment Information](assignment-info)**
   - **[Readings](readings)**
   - **[Misc](misc)**
+- **Game Networking Experiment**
+  - **[How did Mirror Go?](mirror-results)**
+  - **[How did Photon Go?](photon-results)**
 - **Wisdom**
   - **[Initial Talks](initial-talks)**
   - **[Agile](agile)**
