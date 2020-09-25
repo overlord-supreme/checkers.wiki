@@ -16,5 +16,5 @@
 - [Mirror's Github Page](https://github.com/vis2k/Mirror)
 
 ## Diagrams
-![Board Example](https://drive.google.com/uc?export=view&id=1BL3726RvSDyfBHDT8GnPNS2hOMFMfMD7)
-![HUD Example](https://drive.google.com/uc?export=view&id=1CU2bpc4xNRiSuA04Qrats12kcz-yD-rF)
+![Board Example](https://drive.google.com/uc?export=view&id=1BL3726RvSDyfBHDT8GnPNS2hOMFMfMD7)  
+![HUD Example](https://drive.google.com/uc?export=view&id=1CU2bpc4xNRiSuA04Qrats12kcz-yD-rF)  
