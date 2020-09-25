@@ -6,6 +6,7 @@
   - **[Unity Networking](unity-networking)**
   - **[Unity Board Games](unity-board-games)**
   - **[Unit Testing and Videogames](unit-test-games)**
+  - **[Misc Info](misc-info)**
 - **Class Knowledge**
   - **[Faculty Information](faculty-info)**
   - **[Class Information](class-info)**
