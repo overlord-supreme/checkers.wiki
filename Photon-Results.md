@@ -2,7 +2,7 @@
 
 ## Ease of Use
   -Large Documentation with Tutorials and Demos
-  -Straightforward Networking Principles (Connection, disconnection, etc)
+  \n-Straightforward Networking Principles (Connection, disconnection, etc)
 ## Challenges
 
 ## Stability
