@@ -1,0 +1,3 @@
+- **Home**
+  - **[Welcome](home)**
+  - **[Getting Started](getting-started)**
