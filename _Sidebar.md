@@ -13,5 +13,7 @@
   - **[Assignment Information](assignment-info)**
   - **[Readings](readings)**
   - **[Misc](misc)**
-- **Boris Wisdom**
+- **Wisdom**
   - **[Initial Talks](initial-talks)**
+  - **[Agile](agile)**
+  - **[Extreme Programming](extreme-programming)**
