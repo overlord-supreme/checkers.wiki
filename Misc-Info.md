@@ -12,3 +12,7 @@
 
 ### Unit Testing
 - [Notes on "Test-Driven Development by Example" by Kent Beck](https://stanislaw.github.io/2016/01/25/notes-on-test-driven-development-by-example-by-kent-beck.html)
+
+
+### Misc
+- [Video Speed Controller (Chrome)](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk/related)
