@@ -1,7 +1,12 @@
 - **Home**
   - **[Welcome](home)**
   - **[Getting Started](getting-started)**
-- **Knowledge**
+- **Dev Knowledge**
   - **[Unity Basics](unity-basics)**
   - **[Unity Networking](unity-networking)**
   - **[Unit Testing and Videogames](unit-test-games)**
+- **Class Knowledge**
+  - **[Faculty Information](faculty-info)**
+  - **[Class Information](class-info)**
+  - **[Assignment Information](assignment-info)**
+  - **[Readings](readings)**
