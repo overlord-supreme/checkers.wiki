@@ -22,6 +22,6 @@
 - **[Network Setup](network-setup)**
 
 **Wisdom**
-- **[Initial Talks](initial-talks)**
+- **[Boris's Advice](boris-advice)**
 - **[Agile](agile)**
 - **[Extreme Programming](extreme-programming)**
