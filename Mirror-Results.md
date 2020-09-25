@@ -12,3 +12,4 @@
 
 ## References
 - [Mirror's Homepage](https://mirror-networking.com/)
+- [Peer-To-Peer Networking (Wikipedia)](https://en.wikipedia.org/wiki/Peer-to-peer)
