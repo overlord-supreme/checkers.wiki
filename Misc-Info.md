@@ -16,3 +16,4 @@
 
 ### Misc
 - [Video Speed Controller (Chrome)](https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk/related)
+- [Checkers Rules](https://www.officialgamerules.org/checkers)
