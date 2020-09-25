@@ -10,4 +10,8 @@
 
 ### [4: Rare Software Jewels (Parnas)](https://drive.google.com/file/d/1jQ5GiHjRy2WqSjdOcXWi4iLDhGYKo28a/view?usp=sharing)
 
-### [5: ]
+### [5: *Our Worst Current Development Practices* (Capers Jones, 1996)](https://drive.google.com/file/d/1YC9CyNhgwWr6z_vRirMQqHnOoDSzbLQh/view?usp=sharing)
+
+### [6: Safety Critical (Bowen)](https://drive.google.com/file/d/1pWfON7UoQQLOLS_S52b4uOQ7RsZoOjA7/view?usp=sharing)
+
+### [7: Write Stuff (Fishman)](https://drive.google.com/file/d/1AuRKqb12H6YkOLA0PK-7cS_hLLDmNTTP/view?usp=sharing)
