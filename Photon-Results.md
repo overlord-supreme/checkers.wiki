@@ -1,17 +1,21 @@
 
 
 ## Ease of Use
-  -Large Documentation with Tutorials and Demos
+  - Large Documentation with Tutorials and Demos
   
-  -Straightforward Networking Principles (Connection, disconnection, etc)
+  - Straightforward Networking Principles (Connection, disconnection, etc)
+
+  - Getting it working is as simple as following one quick tutorial on creating a multiplayer game. After that point, the rest of development is business as usual, with the only caveat being that we have to make sure we're properly sending all of our operations to the server.
 ## Challenges
-
+  - Will have to develop from a networking first, checkers after perspective
 ## Stability
-  -No reliance on port forwarding
+  - No reliance on port forwarding
 
-  -Cloud hosted service with free account (20 CCU max)
+  - Cloud hosted service with free account (20 CCU max)
 ## Size
-  -Small Asset package with easily understood methods that are overridden for implementation
+  - Small Asset package with easily understood methods that are overridden for implementation
+
+  - Appears to be light in regards to it's hit on bandwidth
 ## Misc
 
 ## References
