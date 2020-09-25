@@ -12,3 +12,5 @@
   - **[Assignment Information](assignment-info)**
   - **[Readings](readings)**
   - **[Misc](misc)**
+- **Boris Wisdom**
+  - **[Initial Talks](initial-talks)**
