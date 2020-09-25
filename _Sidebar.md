@@ -4,6 +4,7 @@
 - **Dev Knowledge**
   - **[Unity Basics](unity-basics)**
   - **[Unity Networking](unity-networking)**
+  - **[Unity Board Games](unity-board-games)**
   - **[Unit Testing and Videogames](unit-test-games)**
 - **Class Knowledge**
   - **[Faculty Information](faculty-info)**
