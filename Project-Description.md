@@ -21,6 +21,8 @@
 - Move Validation
 - Move/Slide Pieces to new positions
 - Refresh the board on the opponent's screen
+- [see here for rules](http://www.usacheckers.com/)
+- [see also](https://www.officialgamerules.org/checkers)
 
 
 
