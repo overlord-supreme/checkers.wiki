@@ -12,5 +12,9 @@
 pandoc test.md --bibliography testlibrary.bib --smart --normalize -s -o success.rtf
 ```
 
+### [Academic Writing in Markdown](https://www.youtube.com/watch?v=hpAJMSS8pvs)
+- note, this is *not* *Github-flavored* Markdown, which you may be more familiar with
+
+
 
 
