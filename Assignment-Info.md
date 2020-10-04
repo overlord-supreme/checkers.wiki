@@ -2,7 +2,7 @@
 - Due:    `2020-10-19`
 - Points: **100**
 
-## [Midterm Group Evaluation](midterm-group-evaluation)
+## [Midterm Group Evaluation](midterm-group-eval)
 - Due:    `2020-10-19`
 - Points: **100**
 
