@@ -2,7 +2,10 @@
 - **DUE:** `2020-10-19`
 - **POINTS:** `100`
 
-&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
 
 
 ## Functional and Non-Functional: What's the Difference?
