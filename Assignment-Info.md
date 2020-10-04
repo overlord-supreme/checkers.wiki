@@ -10,6 +10,10 @@
 - Due:    `2020-10-28`
 - Points: **100**
 
+## Test Cases
+- Due:    `2020-11-11`
+- Points: **100**
+
 ## Final Project
 - Due:    `2020-11-30`
 - Points: **100**
