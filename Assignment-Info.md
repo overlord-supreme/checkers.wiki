@@ -18,6 +18,6 @@
 - Due:    `2020-11-30`
 - Points: **100**
 
-## [Final Group Evaluation](final-group-evaluation)
+## [Final Group Evaluation](final-group-eval)
 - Due:    `2020-11-30`
 - Points: **100**
