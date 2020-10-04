@@ -38,7 +38,22 @@ pandoc *.md > book.html
 ```
 
 ### [Building Docs Like Code: Continuous Integration for Documentation](https://www.youtube.com/watch?v=wEt_8twQctQ)
-- *(unwatched)*
+- `PR` -> `Unit Test` -> `Docs Update`
+- treat doc-bugs like code-bugs
+- include docs in code-review
+- make part of ci/cd
+- tie versioning to git
+- mkdocs
+  - yaml config
+  - markdown text
+  - themes
+  - python, jinja2
+  - extensions
+- current setup (2019)
+  - [cookiecutter (md docs)](https://github.com/cookiecutter/cookiecutter)
+  - [github pages](https://pages.github.com/)
+  - [Documentation Pipeline for Publishing to Github Pages.](https://github.com/UnlockedEdu/documentation-pipeline-generator)
+
 
 
 
