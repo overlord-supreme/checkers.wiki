@@ -37,6 +37,10 @@ py -m mkdocs serve # serves it on port `8080`
 pandoc *.md > book.html
 ```
 
+### [Building Docs Like Code: Continuous Integration for Documentation](https://www.youtube.com/watch?v=wEt_8twQctQ)
+- *(unwatched)*
+
+
 
 
 
