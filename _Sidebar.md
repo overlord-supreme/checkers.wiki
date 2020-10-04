@@ -16,6 +16,14 @@
 - **[Readings](readings)**
 - **[Misc](misc)**
 
+**Assignment Notes**
+- **[Requirements Specification](requirements-specification)**
+- **[Midterm Group Eval](midterm-group-eval)**
+- **[Design Document](design-document)**
+- **[Test Cases](test-cases)**
+- **[Final Project](final-project)**
+- **[Final Group Eval](final-group-eval)**
+
 **Networking**
 - **[Review: *Mirror*](mirror-results)**
 - **[Review: *Photon*](photon-results)**
