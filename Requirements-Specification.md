@@ -123,9 +123,11 @@ items.
 
 ### Glossary
 - (1 page)
+- covers any used terms
 
 ### References
 - (1 page)
+- Not well used, but where citations go
 
 
 
