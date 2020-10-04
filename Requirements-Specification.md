@@ -93,13 +93,33 @@
 ### Non-Functional Requirements
 - (3 pages)
 - same pattern as [Functional Requirements](#functional-requirements), but less detailed
-- mostly *performance* related
+- mostly *performance* related (Operating System, Networking, Game Engine, Accessibility)
 
 ### User Interface
 - (8 pages)
+- Mock-ups of the Interface, checklist of all required items
+- covers each screen, includes state diagrams for navigating between screens
 
 ### Use Cases
 - (4 pages)
+- since this is a game, this covers *every in-game action* a player can take
+- written like this
+> ### `6.1.8` Ending and Restarting Game (from Server)
+> #### Brief
+> The game ends after 5 minutes have passed from entering the
+Main Game Screen on Server. Then the game enters the Round
+End Screen on the screen. After 1 minutes have passed from
+entering the Round End Screen the game will start a new instance
+of the Main Game Screen. All players still connected to the server
+will be placed in new game instance with new avatars.
+> #### Precondition
+> Game timer ends
+> #### Action
+> Players wait a few moments
+> #### Postcondition
+> The new instance of the Main Game Screen will
+have representations of all connected players and newly spawned
+items.
 
 ### Glossary
 - (1 page)
