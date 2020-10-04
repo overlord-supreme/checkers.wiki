@@ -4,6 +4,22 @@
 
 
 
+
+## Functional and Non-Functional: What's the Difference?
+
+### Functional Requirement
+- [Wikipedia: Functional Requirement](https://en.wikipedia.org/wiki/Functional_requirement)
+- These test **Behavior** of a system
+- **Example:** All Toast is Butter-Side Up
+- This affects *Systems Design*, but does not care about how it is done
+
+### Non-Functional Requirement
+- [Wikipedia: Non-Functional Requirement](https://en.wikipedia.org/wiki/Non-functional_requirement)
+- These test **Performance** of a system
+- **Example:** All Toast is Delivered in 1000 ms
+- This affects *Systems Architecture*, but does not care about the intended purpose
+
+
 ## Example Requirements Doc Structure
 - (39 pages, taken from a senior project called "Remote Raiders")
 
@@ -38,16 +54,19 @@
 
 ### Functional Requirements
 - (14 pages)
-- Lists each gameplay *Element*
+- Lists each *Element*
 - Breaks *Elements* into *Rules*
 - Each *Rule* has
   - **ID Hash** (Inherited from *Element*)
   - **Priority:** how important this rule is
   - **Description** (one sentence
 - Uses tables, diagrams
+- These are mostly *gameplay* related, and describe relationships between players, enemies, and the game
 
 ### Non-Functional Requirements
 - (3 pages)
+- same pattern as [Functional Requirements](#functional-requirements), but less detailed
+- mostly *performance* related
 
 ### User Interface
 - (8 pages)
