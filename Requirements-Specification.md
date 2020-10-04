@@ -60,7 +60,12 @@
 
 ### Description
 - (5 pages)
-- lists perspective, functions, target audience, and assumptions/dependencies
+- lists perspective, functions, target audience, assumptions/dependencies, and prioritization
+- **Perspective:** Briefly describe what the product is
+- **Functions:** Brief technical capabilities of product
+- **Audience:** Who this is intended for
+- **Assumptions/Dependencies:** Everything this project relies on just *working* and the tradeoffs therein
+- **Prioritization:** Describes how the rest of the document is described
 
 ### Functional Requirements
 - (14 pages)
