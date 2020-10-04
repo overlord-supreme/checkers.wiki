@@ -38,6 +38,13 @@
 
 ### Functional Requirements
 - (14 pages)
+- Lists each gameplay *Element*
+- Breaks *Elements* into *Rules*
+- Each *Rule* has
+  - **ID Hash** (Inherited from *Element*)
+  - **Priority:** how important this rule is
+  - **Description** (one sentence
+- Uses tables, diagrams
 
 ### Non-Functional Requirements
 - (3 pages)
