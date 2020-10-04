@@ -21,8 +21,10 @@ pandoc test.md --bibliography testlibrary.bib --smart --normalize -s -o success.
 
 ### [MkDocs: Homepage](https://www.mkdocs.org/)
 - many FOSS projects use this
-```
-py -m mkdocs build --clean
+```bash
+# `$pwd = docs`
+py -m mkdocs build --clean # builds the documentation (`md` -> `html`)
+py -m mkdocs serve # serves it on port `8080`
 ```
 
 ### [MkDocs PDF Export Plugin](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin)
