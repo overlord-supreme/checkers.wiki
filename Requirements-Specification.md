@@ -2,10 +2,8 @@
 - **DUE:** `2020-10-19`
 - **POINTS:** `100`
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+
+<br />
 
 
 ## Functional and Non-Functional: What's the Difference?
@@ -23,7 +21,7 @@
 - This affects *Systems Architecture*, but does not care about the intended purpose
 
 
-&nbsp;
+<br /><br /><br /><br />
 
 
 ## Example Requirements Doc Structure
