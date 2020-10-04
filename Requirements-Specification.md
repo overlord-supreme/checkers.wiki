@@ -21,7 +21,10 @@
 - This affects *Systems Architecture*, but does not care about the intended purpose
 
 
-<br /><br /><br /><br />
+<br />
+<br />
+<br />
+<br />
 
 
 ## Example Requirements Doc Structure
