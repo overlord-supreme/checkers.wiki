@@ -5,5 +5,55 @@
 
 
 ## Example Requirements Doc Structure
+- (39 pages, taken from a senior project called "Remote Raiders")
+
+
+### Cover
+- (1 page)
+- Name of Project
+- Text: "Requirements Specification"
+- List of Group Members
+- Faculty Advisor
+- Project Stakeholder
+
+
+### Revision History
+- (1 page)
+- Table of Name, Date, Reason for Change, and Revision Number
+> | Name | Date | Reason | Revision |
+> |------|------|--------|----------|
+> | Jeremy Bennett | 2015-07-11 | First Draft and Outline | 0.9 |
+
+### Table of Contents
+- (2 pages)
+- (Goes 3 layers of indentation deep, is hyperlinked to following sections)
+
+### Introduction
+- (1 page)
+
+### Description
+- (5 pages)
+
+### Functional Requirements
+- (14 pages)
+
+### Non-Functional Requirements
+- (3 pages)
+
+### User Interface
+- (8 pages)
+
+### Use Cases
+- (4 pages)
+
+### Glossary
+- (1 page)
+
+### References
+- (1 page)
+
+
+
+
 
 
