@@ -17,7 +17,15 @@ pandoc test.md --bibliography testlibrary.bib --smart --normalize -s -o success.
 
 ### [Madoko: a scholarly markdown](https://www.youtube.com/watch?v=Aa-ustkfU4Y)
 - might be interesting to mess with
+- adds a bunch of features, styles nicely
 
+### [MkDocs: Homepage](https://www.mkdocs.org/)
+- many FOSS projects use this
+
+### [Markdown and including multiple files](https://stackoverflow.com/questions/4779582/markdown-and-including-multiple-files)
+```
+pandoc *.md > book.html
+```
 
 
 
