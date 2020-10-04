@@ -12,6 +12,7 @@
 **Class Knowledge**
 - **[Faculty Information](faculty-info)**
 - **[Class Information](class-info)**
+- **[Project Description](project-description)**
 - **[Assignment Information](assignment-info)**
 - **[Readings](readings)**
 - **[Misc](misc)**
