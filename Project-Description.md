@@ -19,7 +19,7 @@
 | Code Coverage                                   |  5%   |               |
 | Bug Tracking                                    |  5%   |               |
 | Version Identification                          |  5%   |               |
-| **Acceptance Test (Demo works)**                |       | **Required**  |
-| **Source Code**                                 |       | **Required**  |
+| **Acceptance Test (Demo works)**                |  0%   | **Required**  |
+| **Source Code**                                 |  0%   | **Required**  |
 | Produce Meets Expected Quality                  | 40%   |               |
 
