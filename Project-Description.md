@@ -26,7 +26,16 @@
 
 
 
+
 ## Deliverables and Development Expectations
+
+> Make use of **Version Control**, **Document** and **Track** your bugs, **Cover** your **Code**, and perform **Static Analysis**.
+
+> The **Version identifier** should be displayed either in the application splash screen or the in an "About" menu item.
+
+> At selected times during the term the TA will review with your team the implementation of these practices.
+
+> All members of the team must be present during the final demo.
 
 
 
