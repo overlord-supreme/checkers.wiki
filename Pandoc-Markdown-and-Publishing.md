@@ -21,6 +21,9 @@ pandoc test.md --bibliography testlibrary.bib --smart --normalize -s -o success.
 
 ### [MkDocs: Homepage](https://www.mkdocs.org/)
 - many FOSS projects use this
+```
+py -m mkdocs build --clean
+```
 
 ### [MkDocs PDF Export Plugin](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin)
 - way of styling and exporting the above
