@@ -22,6 +22,8 @@ pandoc test.md --bibliography testlibrary.bib --smart --normalize -s -o success.
 ### [MkDocs: Homepage](https://www.mkdocs.org/)
 - many FOSS projects use this
 ```bash
+pip install mkdocs # installs mkdocs
+mkdocs new docs # creates new project
 # `$pwd = docs`
 py -m mkdocs build --clean # builds the documentation (`md` -> `html`)
 py -m mkdocs serve # serves it on port `8080`
