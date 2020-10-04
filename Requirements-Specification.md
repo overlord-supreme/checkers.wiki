@@ -2,7 +2,7 @@
 - **DUE:** `2020-10-19`
 - **POINTS:** `100`
 
-
+&nbsp; &nbsp; &nbsp; &nbsp;
 
 
 ## Functional and Non-Functional: What's the Difference?
@@ -18,6 +18,9 @@
 - These test **Performance** of a system
 - **Example:** All Toast is Delivered in 1000 ms
 - This affects *Systems Architecture*, but does not care about the intended purpose
+
+
+&nbsp;
 
 
 ## Example Requirements Doc Structure
