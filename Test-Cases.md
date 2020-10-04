@@ -39,8 +39,8 @@ Optional.
 <br />
 
 
-## Notes
-- First submission of test case will not have an "Actual Results" section. Only the final submission must have this filled out.
+## Note
+First submission of test case will not have an "Actual Results" section. Only the final submission must have this filled out.
 
 
 
