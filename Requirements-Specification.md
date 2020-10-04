@@ -30,9 +30,11 @@
 
 ### Introduction
 - (1 page)
+- lists purpose, scope, and overview
 
 ### Description
 - (5 pages)
+- lists perspective, functions, target audience, and assumptions/dependencies
 
 ### Functional Requirements
 - (14 pages)
