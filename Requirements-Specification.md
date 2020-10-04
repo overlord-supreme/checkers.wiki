@@ -71,12 +71,12 @@
 - (not a page, but relevant)
 - This is how all of the following pages are written
 
-### `3.1.4` Player Objectives
-#### `R4.1` Player Objectives Requirements
-- **`R4.1.1`** Players should be assigned objectives at the beginning of the game. **Priority 1**
-- **`R4.1.2`** Players should be able to complete objectives by performing various actions. **Priority 1**
-- **`R4.1.3`** Players should receive new objectives when older objectives are completed. **Priority 2**
-- **`R4.1.4`** Players will receive points when older objectives are completed. **Priority 2**
+> ### `3.1.4` Player Objectives
+> #### `R4.1` Player Objectives Requirements
+> - **`R4.1.1`** Players should be assigned objectives at the beginning of the game. **Priority 1**
+> - **`R4.1.2`** Players should be able to complete objectives by performing various actions. **Priority 1**
+> - **`R4.1.3`** Players should receive new objectives when older objectives are completed. **Priority 2**
+> - **`R4.1.4`** Players will receive points when older objectives are completed. **Priority 2**
 
 
 ### Functional Requirements
