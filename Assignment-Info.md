@@ -1,4 +1,4 @@
-## NOTE: Deadlines are **MID-DAY**, not MID-NIGHT!!!
+## NOTE: Deadlines are MID-DAY not MID-NIGHT
 
 ## [Requirements Specification](requirements-specification)
 - Due:    `2020-10-19`
