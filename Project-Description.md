@@ -5,6 +5,9 @@
 ## Deliverables and Development Expectations
 
 ## Grading
+
+### NOTE: If any "Required" item fails, the entire project fails
+
 |                     Item                        | Value |     Status    |
 |-------------------------------------------------|-------|---------------|
 | **Requirements Document**                       | 10%   | **Required**  |
