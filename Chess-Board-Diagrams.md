@@ -14,6 +14,7 @@
 - [Full Example](https://jsfiddle.net/M6pfq/)
 - [Checkers Alt Codes](https://altcodeunicode.com/alt-codes-die-checkers-shogi-symbols/)
 - [Make table cells square](https://stackoverflow.com/questions/22835430/make-table-cells-square#22835903)
+- [multiple classes on single element html [closed]](https://stackoverflow.com/questions/17366432/multiple-classes-on-single-element-html)
 
 
 | Symbol | Color | Type | Unicode  |
