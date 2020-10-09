@@ -15,7 +15,11 @@
 - [Checkers Alt Codes](https://altcodeunicode.com/alt-codes-die-checkers-shogi-symbols/)
 - [Make table cells square](https://stackoverflow.com/questions/22835430/make-table-cells-square#22835903)
 - [multiple classes on single element html [closed]](https://stackoverflow.com/questions/17366432/multiple-classes-on-single-element-html)
-
+- [How To Create a Glowing Text](https://www.w3schools.com/howto/howto_css_glowing_text.asp)
+- [Maintain the aspect ratio of a div with CSS](https://stackoverflow.com/questions/1495407/maintain-the-aspect-ratio-of-a-div-with-css?noredirect=1&lq=1)
+- [How to style a div to be a responsive square? [duplicate]](https://stackoverflow.com/questions/19068070/how-to-style-a-div-to-be-a-responsive-square)
+- [Grid of responsive squares](https://stackoverflow.com/questions/20456694/grid-of-responsive-squares/20457076#20457076)
+- [How do I select every other div class element using just CSS (no js)](https://stackoverflow.com/questions/14986810/how-do-i-select-every-other-div-class-element-using-just-css-no-js)
 
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
