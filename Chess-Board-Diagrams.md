@@ -1,42 +1,4 @@
-<style type="text/css">
-a {
-    color:#000;
-    display:block;
-    font-size:60px;
-    height:80px;
-    position:relative;
-    text-decoration:none;
-    text-shadow:0 1px #fff;
-    width:80px;
-}
-
-#chess_board {
-    border:5px solid #333;
-}
-
-#chess_board td {
-    background:#fff;
-    background:-moz-linear-gradient(top, #fff, #eee);
-    background:-webkit-gradient(linear,0 0, 0 100%, from(#fff), to(#eee));
-    box-shadow:inset 0 0 0 1px #fff;
-    -moz-box-shadow:inset 0 0 0 1px #fff;
-    -webkit-box-shadow:inset 0 0 0 1px #fff;
-    height:80px;
-    text-align:center;
-    vertical-align:middle;
-    width:80px;
-}
-
-#chess_board tr:nth-child(odd) td:nth-child(even),
-#chess_board tr:nth-child(even) td:nth-child(odd) {
-    background:#ccc;
-    background:-moz-linear-gradient(top, #ccc, #eee);
-    background:-webkit-gradient(linear,0 0, 0 100%, from(#ccc), to(#eee));
-    box-shadow:inset 0 0 10px rgba(0,0,0,.4);
-    -moz-box-shadow:inset 0 0 10px rgba(0,0,0,.4);
-    -webkit-box-shadow:inset 0 0 10px rgba(0,0,0,.4);
-}
-</style>
+<link href="test.css" rel="stylesheet"></link>
 
 
 ### GIMP?
@@ -52,12 +14,14 @@ a {
 - [Full Example](https://jsfiddle.net/M6pfq/)
 - [Checkers Alt Codes](https://altcodeunicode.com/alt-codes-die-checkers-shogi-symbols/)
 
+
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
 |   ⛀   | White | Man  | `&#9920` |
 |   ⛁   | White | King | `&#9921` |
 |   ⛂   | Black | Man  | `&#9922` |
 |   ⛃   | Black | King | `&#9923` |
+
 
 <table id="chess_board" cellpadding="0" cellspacing="0">
 <tr>
