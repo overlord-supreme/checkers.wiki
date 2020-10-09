@@ -1,4 +1,4 @@
-<link href="test.css" rel="stylesheet"></link>
+<link href="checkers.css" rel="stylesheet"></link>
 
 
 ### GIMP?
