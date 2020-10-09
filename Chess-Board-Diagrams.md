@@ -21,6 +21,9 @@
 - [Grid of responsive squares](https://stackoverflow.com/questions/20456694/grid-of-responsive-squares/20457076#20457076)
 - [How do I select every other div class element using just CSS (no js)](https://stackoverflow.com/questions/14986810/how-do-i-select-every-other-div-class-element-using-just-css-no-js)
 - [CSS box-shadow Property](https://www.w3schools.com/CSSref/css3_pr_box-shadow.asp)
+- [Inner Shadows in CSS: Images, Text and Beyond](https://designshack.net/articles/css/inner-shadows-in-css-images-text-and-beyond/)
+- [CSS Selector that applies to elements with two classes](https://stackoverflow.com/questions/3772290/css-selector-that-applies-to-elements-with-two-classes)
+- []()
 
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
