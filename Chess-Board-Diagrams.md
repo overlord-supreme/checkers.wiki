@@ -9,6 +9,15 @@
 ### UNICODE
 - (Think `CS-164`)
 - [Chess + Using Tables](https://stackoverflow.com/questions/18505921/chess-using-tables#18505975)
+- [Full Example](https://jsfiddle.net/M6pfq/)
+- [Checkers Alt Codes](https://altcodeunicode.com/alt-codes-die-checkers-shogi-symbols/)
+
+| Symbol | Color | Type | Unicode  |
+|--------|-------|------|----------|
+|   ⛀   | White | Man  | `&#9920` |
+|   ⛁   | White | King | `&#9921` |
+|   ⛂   | Black | Man  | `&#9922` |
+|   ⛃   | Black | King | `&#9923` |
 
 <table id="chess_board" cellpadding="0" cellspacing="0">
 <tr>
