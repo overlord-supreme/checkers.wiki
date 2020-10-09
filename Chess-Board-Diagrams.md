@@ -24,6 +24,7 @@
 - [Inner Shadows in CSS: Images, Text and Beyond](https://designshack.net/articles/css/inner-shadows-in-css-images-text-and-beyond/)
 - [CSS Selector that applies to elements with two classes](https://stackoverflow.com/questions/3772290/css-selector-that-applies-to-elements-with-two-classes)
 - [Can a CSS class inherit one or more other classes?](https://stackoverflow.com/questions/1065435/can-a-css-class-inherit-one-or-more-other-classes)
+- [CSS Fonts](https://www.w3schools.com/Css/css_font.asp)
 
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
