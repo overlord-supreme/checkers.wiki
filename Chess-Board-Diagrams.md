@@ -4,6 +4,7 @@
 
 
 ### SVG?
+- [Example](https://freesvg.org/chess-board)
 
 
 ### UNICODE
