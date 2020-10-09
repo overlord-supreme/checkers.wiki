@@ -20,6 +20,7 @@
 - [How to style a div to be a responsive square? [duplicate]](https://stackoverflow.com/questions/19068070/how-to-style-a-div-to-be-a-responsive-square)
 - [Grid of responsive squares](https://stackoverflow.com/questions/20456694/grid-of-responsive-squares/20457076#20457076)
 - [How do I select every other div class element using just CSS (no js)](https://stackoverflow.com/questions/14986810/how-do-i-select-every-other-div-class-element-using-just-css-no-js)
+- [CSS box-shadow Property](https://www.w3schools.com/CSSref/css3_pr_box-shadow.asp)
 
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
