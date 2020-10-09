@@ -61,7 +61,7 @@ a {
 
 <table id="chess_board" cellpadding="0" cellspacing="0">
 <tr>
-    <td><a href="#">8</a></td>
+    <td>8</td>
     <td id="A8"><a href="#" class="rook black">&#9820;</a></td>
     <td id="B8"><a href="#" class="night black">&#9822;</a></td>
     <td id="C8"><a href="#" class="bishop black">&#9821;</a></td>
