@@ -13,6 +13,7 @@
 - [Chess + Using Tables](https://stackoverflow.com/questions/18505921/chess-using-tables#18505975)
 - [Full Example](https://jsfiddle.net/M6pfq/)
 - [Checkers Alt Codes](https://altcodeunicode.com/alt-codes-die-checkers-shogi-symbols/)
+- [Make table cells square](https://stackoverflow.com/questions/22835430/make-table-cells-square#22835903)
 
 
 | Symbol | Color | Type | Unicode  |
