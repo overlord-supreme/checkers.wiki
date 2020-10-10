@@ -25,6 +25,9 @@
 - [CSS Selector that applies to elements with two classes](https://stackoverflow.com/questions/3772290/css-selector-that-applies-to-elements-with-two-classes)
 - [Can a CSS class inherit one or more other classes?](https://stackoverflow.com/questions/1065435/can-a-css-class-inherit-one-or-more-other-classes)
 - [CSS Fonts](https://www.w3schools.com/Css/css_font.asp)
+- [Font scaling based on width of container](https://stackoverflow.com/questions/16056591/font-scaling-based-on-width-of-container)
+- [How to wrap text around a div?](https://stackoverflow.com/questions/13296762/how-to-wrap-text-around-a-div)
+- [How to force 2 DIVs one after another to start on new lines?](https://www.sitepoint.com/community/t/how-to-force-2-divs-one-after-another-to-start-on-new-lines/25219)
 
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
