@@ -38,5 +38,5 @@
 
 **Temporary**
 - **[Who is Doing What?](who-is-doing-what%3F)**
-- **[Chess Board Diagrams](chess-board-diagrams)**
+- **[Checkers Board Diagrams](checkers-board-diagrams)**
 - **[Unity Tron Theme](unity-tron-theme)**
