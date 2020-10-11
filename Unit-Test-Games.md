@@ -59,31 +59,3 @@
 
 
 
-### [Godot Tutorial: Unit testing with GUT](https://www.youtube.com/watch?v=vBbqlfmcAlc)
-- *(unread)*
-
-
-
-### [Godot Unit Testing - Setup & First Test](https://www.youtube.com/watch?v=hNY_as7rUOk)
-- *(unread)*
-
-
-
-### [Godot Tutorial testing with GUT Part1: Best Practices by Rainware](https://www.youtube.com/watch?v=-1IC9QofWIY)
-- *(unread)*
-
-
-
-### [Godot Unit Testing - Stubbing](https://www.youtube.com/watch?v=wvhHHLmzOvw)
-- *(unread)*
-
-
-
-### [Gitlab Pipelines Tutorial: Automatically run Godot Unit tests on git push :)](https://www.youtube.com/watch?v=ZphmU3oLlWs)
-- *(unread)*
-
-
-
-
-
-
