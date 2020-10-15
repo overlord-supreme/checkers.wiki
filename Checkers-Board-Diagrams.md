@@ -28,6 +28,7 @@
 - [Font scaling based on width of container](https://stackoverflow.com/questions/16056591/font-scaling-based-on-width-of-container)
 - [How to wrap text around a div?](https://stackoverflow.com/questions/13296762/how-to-wrap-text-around-a-div)
 - [How to force 2 DIVs one after another to start on new lines?](https://www.sitepoint.com/community/t/how-to-force-2-divs-one-after-another-to-start-on-new-lines/25219)
+- [Can I force a page break in HTML printing?](https://stackoverflow.com/questions/1664049/can-i-force-a-page-break-in-html-printing)
 
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
