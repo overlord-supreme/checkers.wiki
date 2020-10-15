@@ -6,6 +6,7 @@
 
 ### SVG?
 - [Example](https://freesvg.org/chess-board)
+- [SVG in HTML](https://www.w3schools.com/graphics/svg_inhtml.asp)
 
 
 ### UNICODE
