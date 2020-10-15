@@ -29,6 +29,7 @@
 - [How to wrap text around a div?](https://stackoverflow.com/questions/13296762/how-to-wrap-text-around-a-div)
 - [How to force 2 DIVs one after another to start on new lines?](https://www.sitepoint.com/community/t/how-to-force-2-divs-one-after-another-to-start-on-new-lines/25219)
 - [Can I force a page break in HTML printing?](https://stackoverflow.com/questions/1664049/can-i-force-a-page-break-in-html-printing)
+- [div background color in print page doesn't work](https://stackoverflow.com/questions/6553439/div-background-color-in-print-page-doesnt-work)
 
 | Symbol | Color | Type | Unicode  |
 |--------|-------|------|----------|
