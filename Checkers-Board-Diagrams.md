@@ -8,6 +8,7 @@
 - [Example](https://freesvg.org/chess-board)
 - [SVG in HTML](https://www.w3schools.com/graphics/svg_inhtml.asp)
 - [Board](https://freesvg.org/checkers-board)
+- [Pieces](https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces)
 
 
 ### UNICODE
