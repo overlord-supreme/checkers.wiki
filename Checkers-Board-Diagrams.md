@@ -12,7 +12,6 @@
 - [Do I use <img>, <object>, or <embed> for SVG files?](https://stackoverflow.com/questions/4476526/do-i-use-img-object-or-embed-for-svg-files)
 - [SVG for Everybody](https://github.com/jonathantneal/svg4everybody)
 
-
 ### UNICODE
 - (Think `CS-164`)
 - [Chess + Using Tables](https://stackoverflow.com/questions/18505921/chess-using-tables#18505975)
@@ -144,5 +143,12 @@
     <td><a href="#">G</a></td>
     <td><a href="#">H</a></td>
 </tr>
+
+
+
+
+## Pandoc and Mermaid
+- [Mermaid in Pandoc](https://github.com/raghur/mermaid-filter)
+
 
 
