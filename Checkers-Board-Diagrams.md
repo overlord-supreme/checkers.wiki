@@ -11,6 +11,7 @@
 - [Pieces](https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces)
 - [Do I use <img>, <object>, or <embed> for SVG files?](https://stackoverflow.com/questions/4476526/do-i-use-img-object-or-embed-for-svg-files)
 - [SVG for Everybody](https://github.com/jonathantneal/svg4everybody)
+- [Inkscape Glow Tutorial](http://www.ionflux.org/en/inkscape_glow_tutorial_01.html)
 
 ### UNICODE
 - (Think `CS-164`)
