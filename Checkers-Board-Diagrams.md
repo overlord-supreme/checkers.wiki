@@ -10,6 +10,7 @@
 - [Board](https://freesvg.org/checkers-board)
 - [Pieces](https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces)
 - [Do I use <img>, <object>, or <embed> for SVG files?](https://stackoverflow.com/questions/4476526/do-i-use-img-object-or-embed-for-svg-files)
+- [SVG for Everybody](https://github.com/jonathantneal/svg4everybody)
 
 
 ### UNICODE
