@@ -1,5 +1,13 @@
 
+### [Converting multiple Markdown files with links to PDF](https://stackoverflow.com/questions/14899283/converting-multiple-markdown-files-with-links-to-pdf)
+```bash
+pandoc *.md -o result.pdf
+```
 
+### [Converting Markdown to PDF or DOCX with Pandoc](https://www.mscharhag.com/software-development/pandoc-markdown-to-pdf)
+```bash
+pandoc -s -o doc.html part01.md part02.md
+```
 
 ### [Pandoc Homepage](https://pandoc.org/)
 
