@@ -31,6 +31,9 @@
 - **[Review: *Photon*](photon-results)**
 - **[Network Setup](network-setup)**
 
+**Meetings**
+- **[2020-10-23: SDD](2020-10-23)**
+
 **Wisdom**
 - **[Boris's Advice](boris-advice)**
 - **[Agile](agile)**
