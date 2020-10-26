@@ -32,7 +32,7 @@
 - **[Network Setup](network-setup)**
 
 **Meetings**
-- **[2020-10-23: SDD](2020-10-23)**
+- **[2020-10-23: SDD](2020-10-23-meeting)**
 
 **Wisdom**
 - **[Boris's Advice](boris-advice)**
