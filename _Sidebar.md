@@ -40,6 +40,7 @@
 - **[Extreme Programming](extreme-programming)**
 
 **Temporary**
-- **[Who is Doing What?](who-is-doing-what%3F)**
+- **[Who is Doing What](who-is-doing-what%3F)**
 - **[Checkers Board Diagrams](checkers-board-diagrams)**
 - **[Unity Tron Theme](unity-tron-theme)**
+- **[Component Diagram](component-diagram)**
