@@ -10,6 +10,8 @@
 
 
 ## [Test](https://plantuml.com/component-diagram)
+
+### Basic Source Code
 ```mermaid
 @startuml
 customer - [Customer]
@@ -35,8 +37,10 @@ encryption - [Security]
 @enduml
 ```
 
+### Bad Rendering
 ![Bad Component Diagram!](bad-component-diagram.png)
 
+### What it Should Look Like
 ![Good Component Diagram!](https://wcs.smartdraw.com/component-diagram/img/component-diagram-basic.jpg?bn=1510011169)
 
 
