@@ -33,6 +33,7 @@
 
 **Meetings**
 - **[2020-10-23: SDD](2020-10-23-meeting)**
+- **[2020-11-01: Test Cases](2020-11-01-meeting)**
 
 **Wisdom**
 - **[Boris's Advice](boris-advice)**
