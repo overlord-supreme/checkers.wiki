@@ -3,6 +3,15 @@
 
 
 
+### `2020-11-20`
+- [How to Setup a Project for Testing (Unity Tutorial)](https://www.youtube.com/watch?v=Dox5aZjuy3M)
+- [Code Coverage in Unity - Should You Use It (and How)?](https://www.youtube.com/watch?v=CIiOss0gVfw)
+- [How to Unit Test Player Input in Unity](https://www.youtube.com/watch?v=MGx5mb5b3sY)
+- [How To Handle Input Properly In Unity](https://www.youtube.com/watch?v=7Ns8nwYIxDU)
+- watch all of these, great resources
+
+
+
 ### [Unit Tests in Unity](https://www.youtube.com/watch?v=PDYB32qAsLU)
 - *(unwatched)*
 
