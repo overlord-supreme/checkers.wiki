@@ -2,6 +2,17 @@
 
 
 
+## Implementation (`2020-11-20`)
+- **Henry:** Testing
+- **Tom:** Networking
+- **Chris:** Misc - *Meet with Us!*
+- **Conner:** Core
+- **Peter:** UI, Issues, Setup
+
+
+
+
+
 ## Requirements Specification
 - **Conner:** *[Intro](https://github.com/overlord-supreme/checkers/blob/master/docs/requirements/2-intro.md)*, *[Description](https://github.com/overlord-supreme/checkers/blob/master/docs/requirements/3-description.md)*
 - **Chris:** *[Functional Requirements](https://github.com/overlord-supreme/checkers/blob/master/docs/requirements/4-functional.md)*
