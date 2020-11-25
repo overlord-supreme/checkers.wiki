@@ -1,4 +1,19 @@
 
+
+
+
+- [How to Make a Chess Game with Unity](https://www.raywenderlich.com/5441-how-to-make-a-chess-game-with-unity)
+- [Is there any way to view 2d arrays in the inspector? - Unity Answers](https://answers.unity.com/questions/231715/is-there-any-way-to-view-2d-arrays-in-the-inspecto.html)
+
+
+
+
+
+
+
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+## OLD
 ### [Unity 3d: Making a Board Game! - Episode 1](https://www.youtube.com/watch?v=LHQ4ynQhPLY)
 - *(not yet watched)*
 
