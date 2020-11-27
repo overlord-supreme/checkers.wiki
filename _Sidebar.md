@@ -2,6 +2,7 @@
 - **[Welcome](home)**
 - **[Getting Started](getting-started)**
 - **[Overview](overview)**
+- **[Views](views)**
 
 **Dev Knowledge**  
 - **[Unity Basics](unity-basics)**
